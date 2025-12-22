@@ -6,7 +6,7 @@ PathFinder AI is a modern web application built with Next.js and powered by AI c
 ## Core Technologies
 
 ### Frontend Framework
-- **Next.js 15.3.3** - React framework with server-side rendering and routing
+- **Next.js 15.3.3** - React framework with App Router, server components, and full-stack capabilities
 - **React 18.3.1** - UI library for building component-based interfaces
 - **React DOM 18.3.1** - React rendering for web applications
 - **TypeScript 5.x** - Type-safe JavaScript with static typing
@@ -29,7 +29,7 @@ PathFinder AI is a modern web application built with Next.js and powered by AI c
 - **Genkit 1.20.0** - Firebase's AI application framework
 - **@genkit-ai/google-genai** - Google AI integration for Genkit
 - **@genkit-ai/next** - Next.js integration for Genkit
-- **Google Gemini 2.5 Flash** - AI model used for content generation
+- **Google Gemini** - AI model (configured as `googleai/gemini-2.5-flash`) for content generation
 
 ### Backend & Database
 - **Firebase 11.9.1** - Backend-as-a-Service platform including:
@@ -99,7 +99,7 @@ The application includes several AI-powered flows:
 ### Deployment
 - **Firebase App Hosting** - Cloud hosting platform
 - **apphosting.yaml** - Deployment configuration
-- Maximum 1 instance for auto-scaling
+- Auto-scaling configured with a maximum of 1 instance
 
 ## Project Structure
 ```
